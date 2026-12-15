@@ -7,3 +7,8 @@
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/vinca-db-3e77204a10d43bf3/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
