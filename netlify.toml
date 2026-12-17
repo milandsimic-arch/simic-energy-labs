@@ -17,3 +17,8 @@
   for = "/zare-cd5de415bf6c3754/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow, noarchive"
+
+[[headers]]
+  for = "/portfolio-v3-fe31159125fda2ca/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
