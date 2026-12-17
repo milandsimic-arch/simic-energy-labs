@@ -12,3 +12,8 @@
   for = "/vinca-db-3e77204a10d43bf3/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow, noarchive"
+
+[[headers]]
+  for = "/zare-cd5de415bf6c3754/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
