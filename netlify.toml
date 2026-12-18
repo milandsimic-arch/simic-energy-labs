@@ -22,3 +22,8 @@
   for = "/portfolio-v3-fe31159125fda2ca/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow, noarchive"
+
+[[headers]]
+  for = "/portfolio-polished-c73ce4b2373e239e/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
